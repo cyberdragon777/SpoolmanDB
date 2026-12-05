@@ -1205,6 +1205,36 @@
                     "hex": "FDDC07"
                 }
             ]
+        },
+        {
+            "name": "Filatech {color_name}",
+            "country_of_origin": "HU",
+            "material": "PP",
+            "density": 0.95,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                220,
+                250
+            ],
+            "bed_temp_range": [
+                90,
+                120
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
         }
     ]
 }
