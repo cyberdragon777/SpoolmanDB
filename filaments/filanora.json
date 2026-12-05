@@ -1146,6 +1146,65 @@
                     ]
                 }
             ]
+        },
+        {
+            "name": "Filatech {color_name}",
+            "country_of_origin": "HU",
+            "material": "ABS",
+            "density": 1.05,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                240,
+                270
+            ],
+            "bed_temp_range": [
+                90,
+                110
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Red",
+                    "hex": "F03424"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FDDC07"
+                }
+            ]
         }
     ]
 }
