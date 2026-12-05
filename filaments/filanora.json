@@ -1269,6 +1269,120 @@
                     "hex": "D9D2C2"
                 }
             ]
+        },
+        {
+            "name": "Filatech {color_name}",
+            "country_of_origin": "HU",
+            "material": "PA6",
+            "density": 1.14,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                300
+            ],
+            "bed_temp_range": [
+                110,
+                120
+            ],
+            "colors": [
+                {
+                    "name": "White",
+                    "hex": "FFFCF7"
+                }
+            ]
+        },
+        {
+            "name": "Filatech {color_name}",
+            "country_of_origin": "HU",
+            "material": "PA12",
+            "density": 1.03,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                300
+            ],
+            "bed_temp_range": [
+                110,
+                120
+            ],
+            "colors": [
+                {
+                    "name": "White",
+                    "hex": "FFFCF7"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
+        },
+        {
+            "name": "Filatech {color_name}",
+            "country_of_origin": "HU",
+            "material": "PA6-GF30",
+            "density": 1.36,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                300
+            ],
+            "bed_temp_range": [
+                110,
+                120
+            ],
+			"fill": "glass fiber",
+            "colors": [
+                {
+                    "name": "White",
+                    "hex": "FFFCF7"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
         }
     ]
 }
