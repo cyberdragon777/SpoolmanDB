@@ -1240,7 +1240,7 @@
             "name": "Filatech {color_name}",
             "country_of_origin": "HU",
             "material": "PC+ABS",
-            "density": 0.12,
+            "density": 1.12,
             "weights": [
                 {
                     "weight": 1000,
