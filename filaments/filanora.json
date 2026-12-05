@@ -1,0 +1,905 @@
+{
+    "manufacturer": "Filanora",
+    "filaments": [
+        {
+            "name": "Filacorn {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Aluminum",
+                    "hex": "C0C0C0"
+                },
+                {
+                    "name": "Amethyst",
+                    "hex": "6859A5"
+                },
+                {
+                    "name": "Baby Blue",
+                    "hex": "62CBF9"
+                },
+                {
+                    "name": "Bright Yellow",
+                    "hex": "FFFA70"
+                },
+                {
+                    "name": "Bronze",
+                    "hex": "A07957"
+                },
+                {
+                    "name": "Gold",
+                    "hex": "CCAD09"
+                },
+                {
+                    "name": "Ice Blue",
+                    "hex": "A0CAED"
+                },
+                {
+                    "name": "Indigo Blue",
+                    "hex": "4759DD"
+                },
+                {
+                    "name": "Lime",
+                    "hex": "75BD66"
+                },
+                {
+                    "name": "Midnight Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Natural (clear)",
+                    "hex": "FFFFFF",
+                    "translucent": true
+                },
+                {
+                    "name": "Neon Yellow",
+                    "hex": "F4FF65"
+                },
+                {
+                    "name": "Old Gold",
+                    "hex": "D8C98F"
+                },
+                {
+                    "name": "Onyx Black",
+                    "hex": "16191E"
+                },
+                {
+                    "name": "Pearl",
+                    "hex": "D7D1BF"
+                },
+                {
+                    "name": "Pink (Bubblegum)",
+                    "hex": "DE7FC8"
+                },
+                {
+                    "name": "Sand Yellow",
+                    "hex": "E3CBA7"
+                },
+                {
+                    "name": "Slate Gray",
+                    "hex": "6B717C"
+                },
+                {
+                    "name": "Stone",
+                    "hex": "D9D8BC"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn {color_name} silk luster",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "finish": "glossy",
+            "colors": [
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Peach",
+                    "hex": "FCBE95"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "FCC1CE"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FFE554"
+                },
+                {
+                    "name": "Amethyst",
+                    "hex": "6859A5"
+                },
+                {
+                    "name": "Lime",
+                    "hex": "75BD66"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn BIO {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Chocolate Brown",
+                    "hex": "382017"
+                },
+                {
+                    "name": "Cold White",
+                    "hex": "F7F7F7"
+                },
+                {
+                    "name": "Graphite Black",
+                    "hex": "181818"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                },
+                {
+                    "name": "Red",
+                    "hex": "F03424"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FDDC07"
+                },
+                {
+                    "name": "Natural",
+                    "hex": "FBFAEE",
+                    "translucent": true
+                },
+                {
+                    "name": "Transparent Orange",
+                    "hex": "F1B76B",
+                    "translucent": true
+                }
+            ]
+        },
+        {
+            "name": "Filacorn BIO {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "multi_color_direction": "longitudinal",
+            "colors": [
+                {
+                    "name": "Rainbow",
+                    "hexes": [
+                        "3C92A3",
+                        "F4A34B",
+                        "CE3416",
+                        "F78E94",
+                        "B0231F"
+                    ]
+                },
+                {
+                    "name": "Transparent Rainbow",
+                    "hex": "082C62",
+                    "translucent": true
+                }
+            ]
+        },
+        {
+            "name": "Filacorn BIO Flex {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Bronze Brown",
+                    "hex": "604B44"
+                },
+                {
+                    "name": "Cold White",
+                    "hex": "F7F7F7"
+                },
+                {
+                    "name": "Graphite Black",
+                    "hex": "181818"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                },
+                {
+                    "name": "Red",
+                    "hex": "F03424"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FDDC07"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn fluorescent {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "glow": true,
+            "colors": [
+                {
+                    "name": "Green",
+                    "hex": "E2FF89"
+                },
+                {
+                    "name": "Middle Orange",
+                    "hex": "FDC843"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "FF9EBB"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn glitter {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "pattern": "sparkle",
+            "colors": [
+                {
+                    "name": "Amethyst",
+                    "hex": "6859A5"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Bronze",
+                    "hex": "A07957"
+                },
+                {
+                    "name": "Midnight Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Old Gold",
+                    "hex": "E0D4B0"
+                },
+                {
+                    "name": "Red",
+                    "hex": "D24247"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn glitter {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "pattern": "sparkle",
+            "colors": [
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                }
+            ]
+        },
+        {
+            "name": " Filacorn Lithophane {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                200,
+                220
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Off-White (lito)",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Off-White (lito-sepia)",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "White (lito)",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "White (lito-sepia)",
+                    "hex": "FFFFFF"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn BIO Plus {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                },
+                {
+                    "name": "Red",
+                    "hex": "F03424"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FDDC07"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn Plus {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Aluminum",
+                    "hex": "0C0C0C"
+                },
+                {
+                    "name": "Amethyst",
+                    "hex": "6859A5"
+                },
+                {
+                    "name": "Bright Yellow",
+                    "hex": "FFFA70"
+                },
+                {
+                    "name": "Bronze",
+                    "hex": "A07957"
+                },
+                {
+                    "name": "Gold",
+                    "hex": "CCAD09"
+                },
+                {
+                    "name": "Ice Blue",
+                    "hex": "A0CAED"
+                },
+                {
+                    "name": "Lime",
+                    "hex": "75BD66"
+                },
+                {
+                    "name": "Midnight Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Pearl",
+                    "hex": "D7D1BF"
+                },
+                {
+                    "name": "Pink (Bubblegum)",
+                    "hex": "E790CF"
+                },
+                {
+                    "name": "Sand Yellow",
+                    "hex": "E3CBA7"
+                },
+                {
+                    "name": "Slate Gray",
+                    "hex": "6B717C"
+                },
+                {
+                    "name": "Stone",
+                    "hex": "D9D8BC"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn Plus fluorescent {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "glow": true,
+            "colors": [
+                {
+                    "name": "Green",
+                    "hex": "E2FF89"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "FF9EBB"
+                }
+            ]
+        },
+        {
+            "name": " Filacorn Plus Lithophane {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Off-White (lito)",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "White (lito)",
+                    "hex": "FFFFFF"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn Xtra {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Aluminum",
+                    "hex": "C0C0C0"
+                },
+                {
+                    "name": "Amethyst",
+                    "hex": "6859A5"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "082C62"
+                },
+                {
+                    "name": "Bright Yellow",
+                    "hex": "FFFA70"
+                },
+                {
+                    "name": "Gold",
+                    "hex": "CCAD09"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "BFBDBF"
+                },
+                {
+                    "name": "Green",
+                    "hex": "559C3A"
+                },
+                {
+                    "name": "Ice Blue",
+                    "hex": "A0CAED"
+                },
+                {
+                    "name": "Lime",
+                    "hex": "75BD66"
+                },
+                {
+                    "name": "Midnight Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Pearl",
+                    "hex": "D7D1BF"
+                },
+                {
+                    "name": "Pink (Bubblegum)",
+                    "hex": "DE7FC8"
+                },
+                {
+                    "name": "Red",
+                    "hex": "F03424"
+                },
+                {
+                    "name": "Slate Gray",
+                    "hex": "6B717C"
+                },
+                {
+                    "name": "Stone",
+                    "hex": "D9D8BC"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FDDC07"
+                }
+            ]
+        },
+        {
+            "name": "Filacorn Xtra fluorescent {color_name}",
+            "country_of_origin": "HU",
+            "material": "PLA+",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 178,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp_range": [
+                0,
+                60
+            ],
+            "glow": true,
+            "colors": [
+                {
+                    "name": "Green",
+                    "hex": "E2FF89"
+                },
+                {
+                    "name": "Middle Orange",
+                    "hex": "FDC843"
+                }
+            ]
+        }
+    ]
+}
